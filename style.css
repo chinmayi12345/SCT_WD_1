@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Remove background-image from here */
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+#home {
+    background-image: url('https://www.staffordglobal.org/wp-content/uploads/2025/02/12-Online-Learning-Teaching-Strategies-for-Teachers.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+/* Navigation styles */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    transition: background 0.3s ease;
+    z-index: 1000;
+}
+
+nav.scrolled {
+    background: #7c7575;
+}
+
+nav .logo {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: rgb(18, 18, 18);
+    padding: 8px 12px;
+    transition: background 0.3s, color 0.3s;
+}
+
+nav ul li a:hover {
+    background: #f4a261;
+    color: #fff;
+    border-radius: 4px;
+}
+
+
+section {
+    min-height: 100vh;
+    padding: 100px 80px;
+    text-align: center;
+}
+
+
+/* ...existing code... */
+
+.courses-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    margin-top: 24px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+.course-card {
+    background: #fffbe6; /* Different color for course card */
+    border: 1px solid #d1b97c;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    padding: 24px 18px;
+    width: 240px;
+    height: 320px; /* Increased height */
+    text-align: center;
+    transition: box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.course-card:hover {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+}
+
+#course {
+    padding: 40px 0;
+    background: #e3b997;
+}
+
+#about,
+#contact {
+    background:  #e3b997;
+}
